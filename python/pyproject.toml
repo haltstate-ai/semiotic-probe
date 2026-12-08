@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "haltstate-semiotic-probe"
+version = "0.1.0.dev0"
+description = "Semiotic Probe add-on for the HaltState Python SDK"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+dependencies = ["haltstate-sdk @ git+https://github.com/haltstate-ai/sdk-python@75237ad08bebf10768d8dd7d6cff3a307c0d64ac", "httpx>=0.24", "cryptography>=41"]
+
+[tool.setuptools]
+packages = ["haltstate_semiotic_probe"]

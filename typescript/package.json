@@ -1,0 +1,28 @@
+{
+  "name": "@haltstate/semiotic-probe",
+  "version": "0.1.0-dev.0",
+  "description": "Semiotic Probe add-on for the HaltState TypeScript SDK",
+  "license": "AGPL-3.0-only",
+  "main": "./dist/semiotic-probe.js",
+  "types": "./dist/semiotic-probe.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "@haltstate/sdk": ">=2.0.0-dev.4 <3"
+  },
+  "devDependencies": {
+    "@haltstate/sdk": "git+https://github.com/haltstate-ai/sdk-typescript.git#49662f00db9434b6389035bb93f207bac94a2cd7",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  }
+}

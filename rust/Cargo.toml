@@ -1,0 +1,19 @@
+[package]
+name = "haltstate-semiotic-probe"
+version = "0.1.0-dev.0"
+edition = "2021"
+description = "Semiotic Probe add-on for the HaltState Rust SDK"
+license = "AGPL-3.0-only"
+
+[dependencies]
+haltstate = { git = "https://github.com/haltstate-ai/sdk-rust", rev = "aa7596bc11cb1caa76ca5b2c2803727c19e76a9d" }
+base64 = "0.22"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+ed25519-dalek = "2"
+hex = "0.4"
+hmac = "0.12"
+reqwest = { version = "0.11", features = ["json", "rustls-tls"] }
+serde_json = "1"
+sha2 = "0.10"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync"] }
+uuid = { version = "=1.8.0", features = ["v4"] }
